@@ -30,8 +30,8 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| Opentime-0.9.3.apk | Android 安装包 |
+| Opentime-0.11.1.apk | Android 安装包 |
 | Opentime-Calendar-Windows.zip | Windows 桌面清单，解压后运行 Opentime.exe，请确保上述 D 盘目录存在且可写 |
-| Opentime-Guide.zip | 8 张完整操作介绍图 |
+| Opentime-Guide.zip | 8 张完整操作介绍图 （最新图文介绍更新在xhs）
 
 当前提供 Android 和 Windows 版本。鸿蒙兼容环境下的后台与悬浮功能可能受限。
